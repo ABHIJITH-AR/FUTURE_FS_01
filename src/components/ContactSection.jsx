@@ -100,7 +100,10 @@ export const ContactSection = () => {
           templateId,
           {
             from_name: formData.name,
+            name: formData.name,
             reply_to: formData.email,
+            email: formData.email,
+            title: `Portfolio Message from ${formData.name}`,
             message: formData.message,
             to_name: "Abhijith AR",
             to_email: PERSONAL_INFO.email
