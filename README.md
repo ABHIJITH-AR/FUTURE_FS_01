@@ -2,7 +2,7 @@
   <img src="./src/assets/images/github_banner_clean_1785061025924.jpg" alt="Abhijith AR Banner" width="100%" />
 </p>
 
-# Abhijith AR - Portfolio
+# ABHIJITH AR
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhijith-ar-770b47334">
