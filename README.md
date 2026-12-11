@@ -15,8 +15,6 @@
   </a>
 </p>
 
-Welcome to my personal portfolio! I am a B.Tech Computer Science and Engineering student passionate about web development, building scalable web applications, and exploring modern technologies.
-
 ---
 
 ## 🚀 About Me
@@ -84,7 +82,7 @@ An AI-powered resume analyzer providing evaluation scores, detailed feedback, pr
 
 ### 4. **Simple Calculator 2026**
 A modern scientific calculator with history tracking, memory keys, keyboard shortcuts, and a sleek dark theme.
-- **Tech Stack:** React, TypeScript, Vite, Tailwind CSS
+- **Tech Stack:** Html, Css and Javascript 
 <p>
   <a href="https://simple-calculator-five-pearl.vercel.app/">
     <img src="https://img.shields.io/badge/%F0%9F%8C%90_Live_Demo-0066CC?style=for-the-badge&logoColor=white" alt="Live Demo" />
