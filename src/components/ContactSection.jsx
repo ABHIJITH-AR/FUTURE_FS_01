@@ -112,18 +112,19 @@ export const ContactSection = () => {
         setFormData({ name: "", email: "", message: "" });
         setSentSuccess(true);
       } else {
-        // Fallback Client Environment Simulator Mode for Preview Workspace
+        // EmailJS is not configured: open the visitor's mail app with the
+        // message filled in, instead of pretending it was sent.
         console.warn(
-          "EmailJS variables (VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, VITE_EMAILJS_PUBLIC_KEY) are empty. Triggering beautiful local simulated response."
+          "EmailJS variables (VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, VITE_EMAILJS_PUBLIC_KEY) are not set. Falling back to a mailto link."
         );
-        
-        // Simulate actual network latency
-        await new Promise((resolve) => setTimeout(resolve, 1800));
 
-        showToast("Message sent successfully!", "success");
-        
-        setFormData({ name: "", email: "", message: "" });
-        setSentSuccess(true);
+        const subject = encodeURIComponent(`Portfolio message from ${formData.name}`);
+        const body = encodeURIComponent(
+          `${formData.message}\n\nFrom: ${formData.name} (${formData.email})`
+        );
+        window.location.href = `mailto:${PERSONAL_INFO.email}?subject=${subject}&body=${body}`;
+
+        showToast("Opening your email app to send the message.", "success");
       }
     } catch (error) {
       console.error("EmailJS Error:", error);
