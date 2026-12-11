@@ -126,7 +126,7 @@ export const PROJECTS = [
       btnGlow: "from-cyan-500/30 to-blue-600/30 text-cyan-300 border-cyan-400/50 hover:border-cyan-300",
       hoverGlow: "0 20px 40px rgba(0, 242, 254, 0.25)"
     },
-    techStack: ["React", "HTML", "JavaScript", "Vite", "Tailwind CSS", "Node.js", "Express.js"],
+    techStack: ["React", "HTML", "JavaScript", "Vite", "Tailwind CSS", "Node.js", "Express.js", "Supabase"],
     description: "Developed a full-stack Customer Relationship Management (CRM) platform for efficient client lead management. The system includes secure authentication, lead tracking, analytics dashboards, AI-powered forecasting, and complete CRUD operations to streamline business workflows.",
     features: [
       "Secure user authentication",
@@ -204,14 +204,15 @@ export const PROJECTS = [
       btnGlow: "from-amber-500/30 to-orange-600/30 text-amber-300 border-amber-400/50 hover:border-amber-300",
       hoverGlow: "0 20px 40px rgba(245, 158, 11, 0.25)"
     },
-    techStack: ["React", "TypeScript", "Vite", "Tailwind CSS"],
-    description: "Built a modern and responsive calculator application with scientific memory functions, calculation history tracking, keyboard support, and a clean dark-themed user interface for seamless mathematical computations.",
+    techStack: ["HTML", "CSS", "JavaScript"],
+    description: "Built a clean, responsive dark-mode calculator using pure HTML, CSS and JavaScript. It evaluates expressions with a custom parser instead of eval(), saves calculation history and supports full keyboard input.",
     features: [
-      "Basic arithmetic operations",
-      "Scientific memory functions",
-      "Calculation history",
-      "Keyboard shortcuts support",
-      "Responsive dark-themed design."
+      "Basic arithmetic (+, −, ×, ÷, %, decimals)",
+      "Custom recursive-descent parser (no eval())",
+      "Calculation history saved in localStorage (recall, delete, clear)",
+      "Full keyboard support",
+      "Error handling for division by zero, syntax errors and overflow",
+      "Responsive dark-themed design"
     ],
     liveLink: "https://simple-calculator-five-pearl.vercel.app/",
     githubLink: "https://github.com/ABHIJITH-AR/Simple-Calculator.git"
