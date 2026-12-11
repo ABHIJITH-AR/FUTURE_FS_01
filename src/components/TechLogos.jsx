@@ -270,6 +270,31 @@ export const TechLogo = ({ type, className = "", size = 24 }) => {
         />
       );
 
+    case "supabase":
+      return (
+        <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="none">
+          <path
+            d="M13.352 21.653c-.561.706-1.701.318-1.714-.583l-.196-13.214h8.625c1.563 0 2.435 1.805 1.462 3.028l-8.177 10.769z"
+            fill="#3ECF8E"
+          />
+          <path
+            d="M13.352 21.653c-.561.706-1.701.318-1.714-.583l-.196-13.214h8.625c1.563 0 2.435 1.805 1.462 3.028l-8.177 10.769z"
+            fill="url(#supabase-grad)"
+            fillOpacity="0.2"
+          />
+          <path
+            d="M10.648 2.347c.561-.706 1.701-.318 1.714.583l.196 13.214H3.933c-1.563 0-2.435-1.805-1.462-3.028L10.648 2.347z"
+            fill="#3ECF8E"
+          />
+          <defs>
+            <linearGradient id="supabase-grad" x1="11.442" y1="7.856" x2="18.146" y2="17.85" gradientUnits="userSpaceOnUse">
+              <stop stopColor="#249361" />
+              <stop offset="1" stopColor="#3ECF8E" stopOpacity="0" />
+            </linearGradient>
+          </defs>
+        </svg>
+      );
+
     default:
       return (
         <svg
